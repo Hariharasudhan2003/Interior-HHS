@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | My Website</title>
+
+</head>
+<style>
+    *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.container{
+  width: 400px;
+}
+
+.login-box{
+  background:#ffffff;
+  padding:35px;
+  border-radius:14px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+  text-align:center;
+}
+.login-box img{
+  width: 90px;
+  height: 90px;
+  border-radius: 60px;
+}
+
+h2{
+  margin-bottom:6px;
+}
+
+.subtitle{
+  color:#6b7280;
+  font-size:14px;
+  margin-bottom:24px;
+}
+
+.input-group{
+  text-align:left;
+  margin-bottom:18px;
+}
+
+label{
+  font-size:14px;
+  font-weight:600;
+  margin-bottom:6px;
+  display:block;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  border:1px solid #d1d5db;
+  border-radius:10px;
+  font-size:14px;
+  outline:none;
+  transition:0.2s;
+}
+
+input:focus{
+  border-color:#2563eb;
+  box-shadow:0 0 6px rgba(37,99,235,0.25);
+}
+
+.options{
+  display:flex;
+  justify-content:space-between;
+  font-size:14px;
+  margin-bottom:20px;
+}
+
+.options a{
+  text-decoration:none;
+  color:#2563eb;
+  font-weight:600;
+}
+
+.btn{
+  width:100%;
+  background:#2563eb;
+  color:#fff;
+  border:none;
+  padding:12px;
+  font-size:15px;
+  font-weight:600;
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.btn:hover{
+  background:#1e4edb;
+}
+
+.signup-text{
+  font-size:14px;
+  margin-top:18px;
+  color:#6b7280;
+}
+
+.signup-text a{
+  color:#2563eb;
+  text-decoration:none;
+  font-weight:600;
+}
+
+</style>
+<body>
+
+  <div class="container">
+
+    <div class="login-box">
+      <h2>Welcome Back</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHjOT16WMHNSMZyMIIueuqjm63pfHZ_q4aeQ&s" alt="logo">
+      <p class="subtitle">Login to your account</p>
+
+      <form>
+
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" placeholder="••••••••" required>
+        </div>
+
+        <div class="options">
+          <div><input type="checkbox"> Remember me</div>
+          <a href="#">Forgot Password?</a>
+        </div>
+      <a href="index.html" class="btn">Login</a>
+
+        <p class="signup-text">Don’t have an account? <a href="#">Sign Up</a></p>
+
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>
